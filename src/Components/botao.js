@@ -10,7 +10,7 @@ import { css } from "../Components/Styles"
 export default function Botao(props){
     return(
         <TouchableOpacity 
-        style={[css.botao , css.FlexCenter, {width: props.largura, backgroundColor: props.cor}]}
+        style={[css.botao , css.FlexCenter, {width: props.largura, backgroundColor: props.cor, height: props.altura, margin:5}]}
         onPress={props.acao}
         >
         

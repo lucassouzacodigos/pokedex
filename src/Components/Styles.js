@@ -37,7 +37,7 @@ export const css = StyleSheet.create({
         borderColor: "rgba(53, 53, 53, 1)00ff"
     },
     Card:{
-        width: "45%",
+        width: "44%",
         height:200,
         backgroundColor: "#3DC2FF",
         margin:10,

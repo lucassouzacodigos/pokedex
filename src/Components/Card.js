@@ -19,7 +19,13 @@ export default function Card(props){
 
     return(
         <TouchableOpacity onPress={() => router.push(props.goto)} style={[css.Card, {backgroundColor: backgroundColor}]}>
-            <Text>{props.texto}</Text>
+            <Text numberOfLines={1} adjustsFontSizeToFit style={{marginTop:10, marginLeft:10, fontSize:25, color:"white", fontWeight:"bold"}}>{props.texto}</Text>
+
+            <Text numberOfLines={1} adjustsFontSizeToFit style={{backgroundColor:"rgba(0,0,0,0.1)", width:"50%", height:25, marginLeft:10,marginTop:2,alignItems:"end", textAlign:"center", fontWeight:"bold", color:"white", borderRadius:8}}>
+                {props.type}
+            </Text>
+
+            <Image source={{uri : props.uri}} style={{height:100, width:100, position:"absolute", right:0, bottom:20}} />
         </TouchableOpacity>
     )
 }

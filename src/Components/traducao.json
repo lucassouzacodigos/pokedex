@@ -1,0 +1,42 @@
+{
+  "stats": {
+    "hp": "HP",
+    "attack": "Ataque",
+    "defense": "Defesa",
+    "special-attack": "Ataque Especial",
+    "special-defense": "Defesa Especial",
+    "speed": "Velocidade"
+  },
+
+  "ui": {
+    "height": "Altura",
+    "weight": "Peso",
+    "types": "Tipos",
+    "abilities": "Habilidades",
+    "moves": "Movimentos",
+    "about": "Sobre",
+    "status": "Status",
+    "moves_tab": "Movimentos"
+  },
+
+  "types": {
+    "fire": "Fogo",
+    "water": "Água",
+    "grass": "Planta",
+    "electric": "Elétrico",
+    "normal": "Normal",
+    "bug": "Inseto",
+    "poison": "Veneno",
+    "ground": "Terra",
+    "rock": "Pedra",
+    "flying": "Voador",
+    "psychic": "Psíquico",
+    "ice": "Gelo",
+    "dragon": "Dragão",
+    "dark": "Sombrio",
+    "steel": "Aço",
+    "fairy": "Fada",
+    "ghost": "Fantasma",
+    "fighting": "Lutador"
+  }
+}
